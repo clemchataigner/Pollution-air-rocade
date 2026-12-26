@@ -109,9 +109,9 @@ Valeur moyenne ± incertitude élargie *U* (*k* = 2).
 ## Équipe
 
 Clément Chataigner · [LinkedIn](https://www.linkedin.com/in/clement-chataigner/)  
-Cyprien Deveze · [LinkedIn](https://www.linkedin.com/in/cyprien-deveze/) 
-Igor Hémous · [LinkedIn](https://www.linkedin.com/in/igor-h%C3%A9mous/)
-Thomas Marie-Sainte · [LinkedIn](https://www.linkedin.com/in/thomas-marie-sainte-/)
+Cyprien Deveze · [LinkedIn](https://www.linkedin.com/in/cyprien-deveze/)  
+Igor Hémous · [LinkedIn](https://www.linkedin.com/in/igor-h%C3%A9mous/)  
+Thomas Marie-Sainte · [LinkedIn](https://www.linkedin.com/in/thomas-marie-sainte-/)  
 
 ## Organisation du dépôt
 
